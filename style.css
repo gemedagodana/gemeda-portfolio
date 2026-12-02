@@ -428,25 +428,40 @@ footer {
 
 @media (max-width: 768px) {
 
-    .navbar {
-        padding: 15px 22px;
-    }
+    
+.navbar {
+    position: relative;
+    padding: 15px 22px;
+}
 
-    .menu-toggle {
-        display: block;
-    }
+.menu-toggle {
+    display: block;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+    z-index: 1002;
+}
 
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 65px;
-        left: 0;
-        width: 100%;
-        padding: 25px;
-        background: var(--navy);
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 20px;
+.nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: var(--navy);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    z-index: 1001;
+}
+
+.nav-links.active {
+    display: flex;
+}
+
     }
 
     .nav-links.active {
